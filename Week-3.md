@@ -41,7 +41,7 @@ Some properties to note :
 
 # Modular Inverse
 
-What is a modular inverse?
+### What is a modular inverse?
 
 In modular arithmetic we do not have a division operation. However, we do have modular inverses.
 
@@ -49,9 +49,9 @@ In modular arithmetic we do not have a division operation. However, we do have m
 * (A _ A^-1) ≡ 1 (mod C) or equivalently (A _ A^-1) mod C = 1
 * Only the numbers coprime to C (numbers that share no prime factors with C) have a modular inverse (mod C)
 
-How to find the modular inverse?
+### How to find the modular inverse?
 
-A <b>naive method</b> of finding a modular inverse for A (mod C) is:
+1] A <b>naive method</b> of finding a modular inverse for A (mod C) is:
 
 step 1. Calculate A * B mod C for B values 0 through C-1
 
@@ -59,9 +59,10 @@ step 2. The modular inverse of A mod C is the B value that makes A * B mod C = 1
 
 Note that the term B mod C can only have an integer value 0 through C-1, so testing larger values for B is redundant.
 
-Check out the implementation <a href="https://www.geeksforgeeks.org/multiplicative-inverse-under-modulo-m/>here</a>
+Check out the implementation <a href="https://www.geeksforgeeks.org/multiplicative-inverse-under-modulo-m/">here</a>
 
-A better method would be to use <b>Fermat's little theorem</b>:
+
+2] A better method would be to use <b>Fermat's little theorem</b>:
 
 Fermat’s little theorem states that if p is a prime number, then for any integer a, the number a^p – a is an integer multiple of p.
 
@@ -74,3 +75,80 @@ If we multiply both sides with a^(-1), we get
        a^(-1) ≡ a^(m-2) (mod m)
 
 Check out the implementation <a href="https://www.geeksforgeeks.org/fermats-little-theorem/">here</a>
+
+# Map Structures
+
+A <b>map</b> is a generalized array that consists of key-value-pairs. While the keys in an ordinary array are always the consecutive integers 0,1,...,n−1, where n is the size of the array, the keys in a map can be of any data type and they do not have to be consecutive values.
+
+The following code creates a map where the keys are strings and the values are integers:
+
+       map<string,int> m;
+       m["monkey"] = 4;
+       m["banana"] = 3;
+       m["harpsichord"] = 9;
+       cout << m["banana"] << "\n"; // 3
+
+If the value of a key is requested but the map does not contain it, the key is automatically added to the map with a default value. For example, in the
+following code, the key ”iecse” with value 0 is added to the map.
+
+      map<string,int> m;
+      cout << m["iecse"] << "\n"; // 0
+
+The function count checks if a key exists in a map:
+
+      if (m.count("iecse")) {
+       // key exists
+      }
+
+The following code prints all the keys and values in a map:
+
+      for (auto x : m) {
+      cout << x.first << " " << x.second << "\n";
+      }
+
+To know more about maps in STL, refer <a href="https://www.geeksforgeeks.org/map-associative-containers-the-c-standard-template-library-stl/">this</a>
+
+# Set Structures
+
+A <b>set</b> is a data structure that maintains a collection of elements. The basic operations of sets are element insertion, search and removal. The
+benefit of the set structure is that it maintains the order of the elements and provides functions that are not available in unordered_set.
+
+The following code creates a set that contains integers, and shows some of the operations. The function insert adds an element to the set, the function count returns the number of occurrences of an element in the set, and the function erase removes an element from the set.
+
+      set<int> s;
+      s.insert(3);
+      s.insert(2);
+      s.insert(5);
+      cout << s.count(3) << "\n"; // 1
+      cout << s.count(4) << "\n"; // 0
+      s.erase(3);
+      s.insert(4);
+      cout << s.count(3) << "\n"; // 0
+      cout << s.count(4) << "\n"; // 1
+
+A set can be used mostly like a vector, but it is not possible to access the elements using the [] notation. The following code creates a set, prints the
+number of elements in it, and then iterates through all the elements:
+
+      set<int> s = {2,5,6,8};
+      cout << s.size() << "\n"; // 4
+      for (auto x : s) {
+      cout << x << "\n";
+      }
+
+An important property of sets is that all their elements are distinct. Thus, the function count always returns either 0 (the element is not in the set) or 1 (the element is in the set), and the function insert never adds an element to the set if it is already there. The following code illustrates this:
+
+      set<int> s;
+      s.insert(5);
+      s.insert(5);
+      s.insert(5);
+      cout << s.count(5) << "\n"; // 1
+
+The function erase removes all instances of an element from a multiset:
+
+      s.erase(5);
+      cout << s.count(5) << "\n"; // 0
+
+To know more about sets in STL, refer <a href="https://www.geeksforgeeks.org/set-in-cpp-stl/">this</a>
+
+
+
