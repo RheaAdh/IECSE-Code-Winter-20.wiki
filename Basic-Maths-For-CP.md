@@ -1,5 +1,3 @@
-# Basic Maths for Competitive Programming
-
 ## GCD and LCM
 
 The GCD (Greatest Common Divisor) of two numbers is defined as the largest integer that divides both the numbers. For example, 2 is the GCD of 4 and 6. From this concept, follows something called co-primes. Two numbers are said to be co-prime if their GCD is 1. For example, 9 and 8 are co-primes because their GCD is 1.
