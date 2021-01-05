@@ -28,14 +28,17 @@ This asserts that both 38 and 14 give us the same remainder when divided by 12. 
 * Symmetry : An example is the relation "is equal to", because if a = b is true then b = a is also true. Formally, a binary relation R over a set X is symmetric if and only if:
 
        ∀a, b ∈ X(aRb ⟺ bRa)
-Transitivity : a relation between three elements such that if it holds between the first and second and it also holds between the second and third it must necessarily hold between the first and third
+
+* Transitivity : a relation between three elements such that if it holds between the first and second and it also holds between the second and third it must necessarily hold between the first and third
+
 Some properties to note :
 
-if a+b = c, then a (mod N) +b (mod N) ≡ c (mod N)
-if a ≡ b (mod N), then a + k (mod N) = b + k (mod N) for any integer k.
-if a = b (mod N) and c = d (mod N), then a + c ≡ b + d (mod N)
-if a ≡ b (mod N), then -a ≡ -b (mod N)
-Modular Exponentiation , you may find the derivation here.
+1. if a+b = c, then a (mod N) +b (mod N) ≡ c (mod N)
+2. if a ≡ b (mod N), then a + k (mod N) = b + k (mod N) for any integer k.
+3. if a = b (mod N) and c = d (mod N), then a + c ≡ b + d (mod N)
+4. if a ≡ b (mod N), then -a ≡ -b (mod N)
+5. Modular Exponentiation , you may find the derivation <a href="https://www.khanacademy.org/computing/computer-science/cryptography/modarithmetic/a/fast-modular-exponentiation">here</a>.
+
 Modular Inverse
 What is a modular inverse?
 
