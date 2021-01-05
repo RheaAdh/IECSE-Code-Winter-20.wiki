@@ -1,5 +1,4 @@
-# Time Complexities
-## Introduction
+# Introduction to Time Complexities
 Thinking of an efficient algorithm to solve a problem is one of the hardest tasks in competitive programming. Assessing your algorithm's efficiency is of upmost importance. This is where Time complexities are useful. They help us decide whether certain algorithms can solve the problem within the required time and space constraints. Time Complexity is one of the most important metrics of comparison for Algorithms.
 
 For example consider two different sorting algorithms, bubble and quick sort.[Bubble Sort](https://www.geeksforgeeks.org/bubble-sort/)has a time complexity of O(N<sup>2</sup>) whereas [Quick Sort](https://www.geeksforgeeks.org/quick-sort/)has a complexity of O(NlogN). Thus, we conclude that quick sort is more efficient than bubble sort. We will get into Big O notation later in this tutorial.
@@ -102,7 +101,7 @@ int binsearch(int arr[],int low,int high)
 ```
 The logarithm is base 2, i.e, log<sub>2</sub>N
 
-## Fast IO for Competitive Programming
+# Fast IO for Competitive Programming
 In competitive programming, it is important to read input as fast as possible so we save valuable time.
 
 You must have seen various problem statements saying: “Warning: Large I/O data, be careful with certain languages (though most should be OK if the algorithm is well designed)”. Key for such problems is to use Faster I/O techniques.
