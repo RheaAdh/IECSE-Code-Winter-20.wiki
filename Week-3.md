@@ -11,6 +11,7 @@ The number n is defined as the modulus of congruence. The congruence relation ca
 b need not be the remainder of the division of a by n. More precisely, what the above statement asserts is that a and b have the same remainder when divide by n. That is,
 
        a = pn + r,
+
        b = qn + r,
 
 Subtracting both the equations,
@@ -23,9 +24,10 @@ For example,
 
 This asserts that both 38 and 14 give us the same remainder when divided by 12. Now that we have defined what the relation is, let's define some of the important properties of this relation.
 
-* Reflexivity : In mathematics, a binary relation R over a set X is reflexive if it relates every element of X to itself. Formally, this may be written ∀x ∈ X : x R x, or as I ⊆ R where I is the identity relation on X.
+  * Reflexivity : In mathematics, a binary relation R over a set X is reflexive if it relates every element of X to itself. Formally, this may be written ∀x ∈ X : x R x, or as I ⊆ R where I is the identity relation on X.
 * Symmetry : An example is the relation "is equal to", because if a = b is true then b = a is also true. Formally, a binary relation R over a set X is symmetric if and only if:
-∀a, b ∈ X(aRb ⟺ bRa)
+
+       ∀a, b ∈ X(aRb ⟺ bRa)
 Transitivity : a relation between three elements such that if it holds between the first and second and it also holds between the second and third it must necessarily hold between the first and third
 Some properties to note :
 
