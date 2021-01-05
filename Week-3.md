@@ -37,36 +37,40 @@ Some properties to note :
 2. if a ≡ b (mod N), then a + k (mod N) = b + k (mod N) for any integer k.
 3. if a = b (mod N) and c = d (mod N), then a + c ≡ b + d (mod N)
 4. if a ≡ b (mod N), then -a ≡ -b (mod N)
-5. Modular Exponentiation , you may find the derivation <a href="https://www.khanacademy.org/computing/computer-science/cryptography/modarithmetic/a/fast-modular-exponentiation">here</a>.
+5. <a href="https://www.geeksforgeeks.org/modular-exponentiation-power-in-modular-arithmetic/">Modular Exponentiation</a> , you may find the derivation <a href="https://www.khanacademy.org/computing/computer-science/cryptography/modarithmetic/a/fast-modular-exponentiation">here</a>.
 
-Modular Inverse
+# Modular Inverse
+
 What is a modular inverse?
 
 In modular arithmetic we do not have a division operation. However, we do have modular inverses.
 
-The modular inverse of A (mod C) is A^-1
-(A _ A^-1) ≡ 1 (mod C) or equivalently (A _ A^-1) mod C = 1
-Only the numbers coprime to C (numbers that share no prime factors with C) have a modular inverse (mod C)
+* The modular inverse of A (mod C) is A^-1
+* (A _ A^-1) ≡ 1 (mod C) or equivalently (A _ A^-1) mod C = 1
+* Only the numbers coprime to C (numbers that share no prime factors with C) have a modular inverse (mod C)
+
 How to find the modular inverse?
 
-A naive method of finding a modular inverse for A (mod C) is:
+A <b>naive method</b> of finding a modular inverse for A (mod C) is:
+
 step 1. Calculate A * B mod C for B values 0 through C-1
 
 step 2. The modular inverse of A mod C is the B value that makes A * B mod C = 1
 
 Note that the term B mod C can only have an integer value 0 through C-1, so testing larger values for B is redundant.
 
-Check out the implementation here
+Check out the implementation <a href="https://www.geeksforgeeks.org/multiplicative-inverse-under-modulo-m/>here</a>
 
-A better method would be to use Fermat's little theorem
+A better method would be to use <b>Fermat's little theorem</b>:
+
 Fermat’s little theorem states that if p is a prime number, then for any integer a, the number a^p – a is an integer multiple of p.
 
 We can use this theorem to calculate the modular inverse,
 
-a^(m-1) ≡ 1 (mod m)
+       a^(m-1) ≡ 1 (mod m)
 
 If we multiply both sides with a^(-1), we get
 
-a^(-1) ≡ a^(m-2) (mod m)
+       a^(-1) ≡ a^(m-2) (mod m)
 
-Check out the implementation here
+Check out the implementation <a href="https://www.geeksforgeeks.org/fermats-little-theorem/">here</a>
