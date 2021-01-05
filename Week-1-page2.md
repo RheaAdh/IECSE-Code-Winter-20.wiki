@@ -8,10 +8,10 @@ With recursion you can breakdown a complex problem into a simpler unit which can
 ```c++
 int add(int a,int b)
 {
-	if(b==0)				//By the time b becomes 0, a becomes a+b
-		return a;			//As a is now a+b it is safe to return the new value
-	return add(a+1,b-1);	                //Here the output of the secondary call is returned from primary call
-}						//which also applies for that secondary call and further ahead.
+	if(b==0)			//By the time b becomes 0, a becomes a+b
+		return a;		//As a is now a+b it is safe to return the new value
+	return add(a+1,b-1);	        //Here the output of the secondary call is returned from primary call
+}					//which also applies for that secondary call and further ahead.
 ```
 Recursion is a technique by which a function repeatedly calls itself (Or a different function) to have a effect similar to a loop.
 
