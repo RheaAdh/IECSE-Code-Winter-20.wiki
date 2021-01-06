@@ -130,7 +130,7 @@ Example: Let’s say N = 20 = {10100}<sub>2</sub>.
 Now let’s check if it’s 2nd bit is set or not(starting from 0).  
 For that, we have to AND it with 2<sup>2</sup> = 1 << 2 = {100}<sub>2</sub>.
 
-{10100}<sub>2</sub> & {100}<sub>2</sub> = {100}<sub>2</sub> = 4(non-zero number), which means it’s 2nd bit is set.
+{10100}<sub>2</sub> & {100}<sub>2</sub> = {100}<sub>2</sub> = 4(non-zero number), which means it’s 2<sup>nd</sup> bit is set.
 
 ### Property of XOR:
 
