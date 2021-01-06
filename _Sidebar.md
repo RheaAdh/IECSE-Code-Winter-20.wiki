@@ -11,4 +11,7 @@
 * [Bit Manipulation](https://github.com/RheaAdh/IECSE-Code-Winter-Bootcamp/wiki/Bit-Manipulation)
 * [Primality](https://github.com/RheaAdh/IECSE-Code-Winter-Bootcamp/wiki/Primality)
 ## Week 3
+* [Modular Arithmetic and Inverse](https://github.com/RheaAdh/IECSE-Code-Winter-20/wiki/Modular-Arithmetic-and-Inverse)
+* [Maps in STL](https://github.com/RheaAdh/IECSE-Code-Winter-20/wiki/Map-Structures)
+* [Sets in STL](https://github.com/RheaAdh/IECSE-Code-Winter-20/wiki/Set-Structures)
 ## Week 4
