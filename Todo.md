@@ -15,22 +15,15 @@
 
 **w3schools**
 * [C++](https://www.w3schools.com/cpp/)<br>
-* [PYTHON](https://www.w3schools.com/python/)<br>
-* [JAVA](https://www.w3schools.com/java/)<br>
-
-**GFG**
-* [C++](https://www.geeksforgeeks.org/c-plus-plus/#Basics)<br>
-* [JAVA](https://www.geeksforgeeks.org/java//#Basics)<br>
-* [PYTHON](https://www.geeksforgeeks.org/python-programming-language/#Basics)
-
+* [Python](https://www.w3schools.com/python/)<br>
+* [Java](https://www.w3schools.com/java/)<br>
+### Additional Resources (youtube) :<br>
+* [Python](https://www.youtube.com/watch?v=rfscVS0vtbw&list=PLWKjhJtqVAbnqBxcdjVGgT3uVR10bzTEB)
+* [C++](https://www.youtube.com/watch?v=vLnPwxZdW4Y&t=13477s)
+* [Java](https://www.youtube.com/watch?v=eIrMbAQSU34&t=669s)
 ***
 
 ### For practice :
 * [C++](https://www.hackerrank.com/domains/cpp)
 * [Java](https://www.hackerrank.com/domains/java)
 * [Python](https://www.hackerrank.com/domains/python)
-
-
-***
-### Note
-You can choose a particular platform from either hackerrank/codechef/codeforces and solve questions topic wise
