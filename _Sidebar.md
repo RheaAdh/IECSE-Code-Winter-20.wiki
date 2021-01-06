@@ -1,7 +1,7 @@
 # Table Of Contents
 ## Week 0
 * [Home](https://github.com/RheaAdh/IECSE-Code-Winter-20/wiki)
-* [TODO](https://github.com/RheaAdh/IECSE-Code-Winter-20/wiki/Week-0)
+* [Todo](https://github.com/RheaAdh/IECSE-Code-Winter-20/wiki/Todo)
 ## Week 1
 * [Standard Template Library STL](https://github.com/RheaAdh/IECSE-Code-Winter-Bootcamp/wiki/Standard-Template-Library-STL)
 * [Recursion](https://github.com/RheaAdh/IECSE-Code-Winter-Bootcamp/wiki/Recursion)
