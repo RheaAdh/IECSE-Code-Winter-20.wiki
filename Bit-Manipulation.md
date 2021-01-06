@@ -108,13 +108,13 @@ Example: n = 23 = {10111}<sub>2</sub> .
 
 Time Complexity: O(K), where K is the number of one's present in the binary form of the given number.
 
-### Check if the i<sup>th<sup/> bit is set in the binary form of the given number
+### Check if the i<sup>th</sup> bit is set in the binary form of the given number
 
-To check if the i<sup>th<sup/> bit is set or not (1 or not), we can use AND operator. How?
+To check if the i<sup>th<s/up> bit is set or not (1 or not), we can use AND operator. How?
 
-Let’s say we have a number N, and to check whether it’s i<sup>th<sup/> bit is set or not, we can AND it with the number 2<sup>i<sup/>. The binary form of 2<sup>i<sup/> contains only i<sup>th<sup/> bit as set (or 1), else every bit is 0 there. When we will AND it with N, and if the i<sup>th<sup/> bit of N is set, then it will return a non zero number ( 2<sup>i<sup/> to be specific), else 0 will be returned.
+Let’s say we have a number N, and to check whether it’s i<sup>th</sup> bit is set or not, we can AND it with the number 2<sup>i</sup>. The binary form of 2<sup>i</sup> contains only i<sup>th</sup> bit as set (or 1), else every bit is 0 there. When we will AND it with N, and if the i<sup>th</sup> bit of N is set, then it will return a non zero number ( 2<sup>i</sup> to be specific), else 0 will be returned.
 
-Using Left shift operator, we can write 2<sup>i<sup/> as 1 << i . Therefore:
+Using Left shift operator, we can write 2<sup>i</sup> as 1 << i . Therefore:
 
 ```C++
  bool check (int N)
@@ -126,11 +126,11 @@ Using Left shift operator, we can write 2<sup>i<sup/> as 1 << i . Therefore:
     }
 ```
 
-Example: Let’s say N = 20 = {10100}<sub>2<sub/>.  
+Example: Let’s say N = 20 = {10100}<sub>2</sub>.  
 Now let’s check if it’s 2nd bit is set or not(starting from 0).  
-For that, we have to AND it with 2<sup>2<sup/> = 1 << 2 = {100}<sub>2<sub/>.
+For that, we have to AND it with 2<sup>2</sup> = 1 << 2 = {100}<sub>2</sub>.
 
-{10100}<sub>2<sub/> & {100}<sub>2<sub/> = {100}<sub>2<sub/> = 4(non-zero number), which means it’s 2nd bit is set.
+{10100}<sub>2</sub> & {100}<sub>2<sub/> = {100}<sub>2</sub> = 4(non-zero number), which means it’s 2nd bit is set.
 
 ### Property of XOR:
 
