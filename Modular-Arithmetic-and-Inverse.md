@@ -64,7 +64,7 @@ Check out the implementation <a href="https://www.geeksforgeeks.org/multiplicati
 
 2] A better method would be to use <b>Fermat's little theorem</b>:
 
-Fermat’s little theorem states that if p is a prime number, then for any integer a, the number a^p – a is an integer multiple of p.
+Fermat’s little theorem states that if p is a prime number, then for any integer a, the number a<sup>p</sup> – a is an integer multiple of p.
 
 We can use this theorem to calculate the modular inverse,
 
