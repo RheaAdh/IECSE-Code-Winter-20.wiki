@@ -38,7 +38,40 @@ The function erase removes all instances of an element from a multiset:
       s.erase(5);
       cout << s.count(5) << "\n"; // 0
 
-To know more about sets in STL, refer <a href="https://www.geeksforgeeks.org/set-in-cpp-stl/">this</a>
+### JAVA EQUIVALENT
+
+The set interface present in the "java.util" package and extends the Collection interface is an unordered collection of objects in which duplicate values cannot be stored.
+
+The Set interface is declared as:
+
+     public interface Set extends Collection
+
+Since Set is an interface, objects cannot be created of the type set. We always need a class which extends this list in order to create an object. This type-safe set can be defined as:
+
+     // Ob is the type of the object to be stored in Set
+     Set<Ob> set = new HashSet<Ob> ();
+
+In order to add an element to the Set, we can use the add() method.
+
+     Set<String> hs = new HashSet<String>(); 
+     hs.add("B"); 
+     hs.add("B"); 
+     hs.add("A"); // hs = [A,B]
+
+The values can be removed from the Set using the remove() method.
+ 
+     hs.remove("B"); // hs=[A]
+
+Iterating though the Set:
+        
+     for (String value : hs) 
+        System.out.print(value + ", "); 
+
+# References:
+
+https://www.geeksforgeeks.org/set-in-cpp-stl/
+
+https://www.geeksforgeeks.org/set-in-java/
 
 
 
