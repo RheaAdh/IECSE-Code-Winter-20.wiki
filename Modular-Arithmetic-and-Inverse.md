@@ -46,7 +46,7 @@ Some properties to note :
 In modular arithmetic we do not have a division operation. However, we do have modular inverses.
 
 * The modular inverse of A (mod C) is A^-1
-* (A * A^-1) ≡ 1 (mod C) or equivalently (A * A^-1) mod C = 1
+* (A * A<sup>-1</sup>) ≡ 1 (mod C) or equivalently (A * A<sup>-1</sup>) mod C = 1
 * Only the numbers coprime to C (numbers that share no prime factors with C) have a modular inverse (mod C)
 
 ### How to find the modular inverse?
