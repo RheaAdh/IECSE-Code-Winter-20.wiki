@@ -29,4 +29,5 @@ The following code prints all the keys and values in a map:
       }
 
 To know more about maps in STL, refer <a href="https://www.geeksforgeeks.org/map-associative-containers-the-c-standard-template-library-stl/">this</a>
+A reference to maps in Java : <a href="https://www.geeksforgeeks.org/map-interface-java-examples/">Maps</a>
 
