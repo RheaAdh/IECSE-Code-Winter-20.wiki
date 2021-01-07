@@ -28,6 +28,27 @@ The following code prints all the keys and values in a map:
       cout << x.first << " " << x.second << "\n";
       }
 
-To know more about maps in STL, refer <a href="https://www.geeksforgeeks.org/map-associative-containers-the-c-standard-template-library-stl/">this</a>
+### JAVA EQUIVALENT
+
+Map interface is present in the java.util package which can be accessed as follows:
+
+      import java.util.*; 
+
+A map can be created as shown below:
+     
+      Map<String, Integer> hm  = new HashMap<String, Integer>(); 
+      hm.put("a", new Integer(100)); 
+      hm.put("b", new Integer(200)); 
+      hm.put("c", new Integer(300)); 
+      hm.put("d", new Integer(400)); 
+
+Traversing through the map:
+      
+      for (Map.Entry<String, Integer> me : hm.entrySet()) { 
+          System.out.print(me.getKey() + ":"); 
+          System.out.println(me.getValue()); 
+      } 
+ 
+To know more about maps in STL, refer <a href="https://www.geeksforgeeks.org/map-associative-containers-the-c-standard-template-library-stl/">this</a><br>
 A reference to maps in Java : <a href="https://www.geeksforgeeks.org/map-interface-java-examples/">Maps</a>
 
