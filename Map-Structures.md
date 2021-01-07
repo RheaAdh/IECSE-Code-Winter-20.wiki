@@ -49,6 +49,9 @@ Traversing through the map:
           System.out.println(me.getValue()); 
       } 
  
-To know more about maps in STL, refer <a href="https://www.geeksforgeeks.org/map-associative-containers-the-c-standard-template-library-stl/">this</a><br>
-A reference to maps in Java : <a href="https://www.geeksforgeeks.org/map-interface-java-examples/">Maps</a>
+# References:
+
+https://www.geeksforgeeks.org/map-associative-containers-the-c-standard-template-library-stl/
+
+https://www.geeksforgeeks.org/map-interface-java-examples/
 
