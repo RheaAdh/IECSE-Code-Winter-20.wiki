@@ -108,7 +108,7 @@ You must have seen various problem statements saying: “Warning: Large I/O data
 
 For such problems, the I/O data is extremely large and what we require is fast IO.
 ## C++
-Most of you who use C++ would be using cin-cout for IO. However you might find it surprising to know that scanf and printf are actually faster than cin-cout. In fact, scanf is actually almost 5 times faster. You can check out some comparisons here.
+Most of you who use C++ would be using cin-cout for IO. However you might find it surprising to know that scanf and printf are actually faster than cin-cout. In fact, scanf is actually almost 5 times faster. You can check out some comparisons [here](https://www.geeksforgeeks.org/cincout-vs-scanfprintf/).
 
 This is because the C++ library includes the C library, it needs to support the C and C++ I/O at the same time. To synchronize the buffers, cin is synchronizing itself with the underlying C-library’s stdio buffer. As a result, it runs slightly slower. Although it’s slower, it lets you freely mix C++ and C I/O. However there's a work around for this.
 ```c++
