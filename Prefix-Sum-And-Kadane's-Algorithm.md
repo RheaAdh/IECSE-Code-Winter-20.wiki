@@ -1,5 +1,5 @@
 # Prefix Sum
-A really common problem encountered in competitive programming can be solved using the concept of [prefix sum](https://www.geeksforgeeks.org/prefix-sum-array-implementation-applications-competitive-programming/). Given an array arr[] of size n, its prefix sum array is another array prefixSum[] of same size such that the value of prefixSum[i] is arr[0] + arr[1] + arr[2] … arr[i].
+A really common problem encountered in competitive programming can be solved using the concept of [prefix sum](https://www.geeksforgeeks.org/prefix-sum-array-implementation-applications-competitive-programming/). Given an array `arr[]` of size `n`, its prefix sum array is another array `prefixSum[]` of same size such that the value of `prefixSum[i]` is `arr[0] + arr[1] + arr[2] … arr[i]`.
 
     arr[] = {10, 20, 10, 5, 15}
     prefixSum[] = {10, 30, 40, 45, 60}
