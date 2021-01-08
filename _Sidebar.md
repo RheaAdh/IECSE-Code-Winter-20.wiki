@@ -15,3 +15,4 @@
 * [Maps in STL](https://github.com/RheaAdh/IECSE-Code-Winter-20/wiki/Map-Structures)
 * [Sets in STL](https://github.com/RheaAdh/IECSE-Code-Winter-20/wiki/Set-Structures)
 ## Week 4
+* [Prefix sum and Kadane's Algorithm](https://github.com/RheaAdh/IECSE-Code-Winter-20/wiki/Prefix-Sum-And-Kadane's-Algorithm)
