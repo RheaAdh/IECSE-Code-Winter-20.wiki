@@ -11,7 +11,8 @@ This easily transitions us to another really important concept: Kadane's Algorit
 Here is the problem statement, try to solve it on your own using what you've just learned (prefix sum). 
 [Maximum Subarray Sum](https://leetcode.com/problems/maximum-subarray/)
 
-[Here](https://www.geeksforgeeks.org/largest-sum-contiguous-subarray/) is the detailed implementation of Kadane's Algorithm.
+[Here](https://www.geeksforgeeks.org/largest-sum-contiguous-subarray/) is the detailed implementation of Kadane's Algorithm.   
+You can also refer to [this](https://www.youtube.com/watch?v=2MmGzdiKR9Y&feature=youtu.be) video to get a good understanding.
 
 You can also try solving [this](https://www.geeksforgeeks.org/find-if-there-is-a-subarray-with-0-sum/) question to get a little more comfortable with the concept. 
 
