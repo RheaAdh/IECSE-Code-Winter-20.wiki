@@ -1,4 +1,4 @@
-### Self Study topics (Some prerequisites before starting off with the tasks):
+### Self Study topics :
 
 * Variables<br>
 * Conditional Statements<br>
@@ -24,6 +24,11 @@
 ***
 
 ### For practice :
-* [C++](https://www.hackerrank.com/domains/cpp)
-* [Java](https://www.hackerrank.com/domains/java)
-* [Python](https://www.hackerrank.com/domains/python)
+* [Hackerrank](https://www.hackerrank.com)
+* [Codechef](https://www.codechef.com/)
+* [Codeforces](https://codeforces.com/problemset)
+
+***
+
+### Additional Material
+* [Do check this out !](https://www.codechef.com/cptutorials?itm_medium=navmenu&itm_campaign=cptutorials)
