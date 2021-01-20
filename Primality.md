@@ -47,7 +47,7 @@ Using this theorem, we can reduce the loop even further to check until sqrt(n) f
 ```C++
 bool isPrime(int x)
 {
-    for(int i=0;i*i<=x;i++)
+    for(int i=2;i*i<=x;i++)
     {
         if(x%i == 0)
             return false;
